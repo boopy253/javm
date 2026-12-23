@@ -169,13 +169,3 @@ rm -rf "$HOME/.javm"
 ```
 
 ---
-## Maintainer
-
-`javm` is maintained by [Jackson Li (@boopy253)](https://github.com/boopy253).
-
-Other selected upstream open-source contributions by the maintainer:
-
-- [SeaQL/sea-orm #3194](https://github.com/SeaQL/sea-orm/pull/3194) — merged fix for `select_as` projection aliases in combined selects.
-- [saleyn/erlexec #214](https://github.com/saleyn/erlexec/pull/214) — merged fix for native-port reply routing and pending-caller transaction IDs.
-- [Scottcjn/Rustchain #5347](https://github.com/Scottcjn/Rustchain/pull/5347) — merged macOS `sysctl` hardware probes and tests.
-- [vercel/next.js #94431](https://github.com/vercel/next.js/issues/94431), [#94432](https://github.com/vercel/next.js/issues/94432), and [#94435](https://github.com/vercel/next.js/pull/94435) — Turbopack inferred-root issue reports, a reproduction, and a proposed fix (closed, unmerged).
